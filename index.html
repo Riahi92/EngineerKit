@@ -7,6 +7,7 @@
   <meta name="description" content="Politique de confidentialité de l'application Android EngineerKit.">
   <meta name="theme-color" content="#102449">
   <title>Politique de confidentialité | EngineerKit</title>
+
   <style>
     :root {
       --primary: #2563eb;
@@ -17,7 +18,9 @@
       --border: #e2e8f0;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -49,7 +52,10 @@
       margin: 0 0 10px;
     }
 
-    header p { color: #dbeafe; margin: 5px; }
+    header p {
+      color: #dbeafe;
+      margin: 5px;
+    }
 
     main {
       max-width: 900px;
@@ -79,9 +85,17 @@
       margin-top: 20px;
     }
 
-    p { margin: 10px 0; }
-    ul, ol { padding-left: 25px; }
-    li { margin-bottom: 7px; }
+    p {
+      margin: 10px 0;
+    }
+
+    ul, ol {
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
 
     a {
       color: var(--primary);
@@ -116,12 +130,18 @@
     }
 
     @media (max-width: 650px) {
-      header { padding: 45px 15px 65px; }
+      header {
+        padding: 45px 15px 65px;
+      }
+
       main {
         margin: -30px 12px 25px;
         padding: 24px 19px;
       }
-      h2 { font-size: 19px; }
+
+      h2 {
+        font-size: 19px;
+      }
     }
   </style>
 </head>
@@ -132,58 +152,65 @@
   <div class="logo">ENGINEERKIT · ANDROID</div>
   <h1>Politique de confidentialité</h1>
   <p>Protection des données et respect de la vie privée</p>
-  <p>Dernière mise à jour : 10 novembre 2026</p>
+  <p>Dernière mise à jour : 27 novembre 2026</p>
 </header>
 
 <main>
 
 <section>
   <h2>1. Présentation</h2>
+
   <p>
     EngineerKit est une application Android développée
     par Marwen Riahi, destinée aux étudiants, ingénieurs
     et professionnels des différentes disciplines
     de l'ingénierie.
   </p>
+
   <p>
     Elle propose des outils techniques, des calculateurs
     scientifiques, des convertisseurs d'unités et
     diverses fonctionnalités facilitant les activités
     d'ingénierie.
   </p>
+
   <p>
-    EngineerKit est conçue pour fonctionner localement,
-    sans nécessiter de création de compte ni de
-    connexion Internet.
+    Les outils de calcul fonctionnent localement,
+    sans nécessiter de création de compte utilisateur.
+  </p>
+
+  <p>
+    À partir de la version 1.0.2, une connexion Internet
+    peut être utilisée pour la diffusion de publicités
+    et la gestion du consentement des utilisateurs.
+    Les versions antérieures sans AdMob ne réalisent
+    pas ces traitements publicitaires.
   </p>
 </section>
 
 <section>
   <h2>2. Données collectées et traitées</h2>
-  <p>
-    Dans sa version actuelle, EngineerKit ne collecte
-    aucune donnée personnelle identifiable et ne
-    transmet aucune donnée utilisateur à des
-    serveurs externes.
-  </p>
 
   <h3>2.1. Données des calculateurs</h3>
+
   <p>
-    Les valeurs numériques et paramètres techniques
-    saisis sont traités localement dans la mémoire
-    de l'appareil.
+    Les valeurs numériques et les paramètres techniques
+    saisis par les utilisateurs sont traités localement
+    sur leur appareil.
   </p>
+
   <p>
-    Ces informations ne sont pas transmises à des
-    tiers et ne sont pas enregistrées de manière
-    permanente.
+    Ces informations ne sont pas destinées à être
+    transmises aux services publicitaires.
   </p>
 
   <h3>2.2. Préférences locales</h3>
+
   <p>
-    EngineerKit conserve certaines préférences
-    dans le stockage privé de l'application :
+    EngineerKit conserve certaines préférences dans
+    le stockage privé de l'application :
   </p>
+
   <ul>
     <li>Le thème d'affichage sélectionné.</li>
     <li>Le système d'unités de mesure utilisé.</li>
@@ -191,27 +218,74 @@
     <li>Les outils ajoutés aux favoris.</li>
     <li>Les dix derniers outils consultés.</li>
   </ul>
+
   <p>
     Ces préférences sont enregistrées localement
     à l'aide de SharedPreferences d'Android.
   </p>
 
   <h3>2.3. Presse-papiers</h3>
+
   <p>
-    L'utilisateur peut copier certains résultats
-    de calcul dans le presse-papiers de son appareil.
+    L'utilisateur peut copier certains résultats de
+    calcul dans le presse-papiers de son appareil.
     Cette opération intervient uniquement à sa demande.
+  </p>
+
+  <p>
     EngineerKit ne lit pas le contenu précédemment
     enregistré dans le presse-papiers.
+  </p>
+
+  <h3>2.4. Données publicitaires et techniques</h3>
+
+  <p>
+    EngineerKit intègre le SDK Google Mobile Ads
+    (Google AdMob) pour la diffusion de publicités.
+  </p>
+
+  <p>
+    Ce service peut collecter et transmettre
+    automatiquement certaines informations, notamment :
+  </p>
+
+  <ul>
+    <li>L'adresse IP de l'appareil.</li>
+    <li>La localisation géographique approximative
+        estimée à partir de l'adresse IP.</li>
+    <li>L'identifiant publicitaire Android.</li>
+    <li>Les identifiants de l'appareil ou du compte
+        publicitaire lorsqu'ils sont disponibles.</li>
+    <li>Les interactions avec l'application.</li>
+    <li>Les impressions et interactions publicitaires.</li>
+    <li>Les informations de diagnostic.</li>
+    <li>Les informations relatives aux performances
+        de l'application.</li>
+  </ul>
+
+  <p>
+    Le SDK Google User Messaging Platform (UMP)
+    peut également traiter et conserver les choix
+    de confidentialité et les signaux nécessaires
+    à leur application.
+  </p>
+
+  <p>
+    Les données effectivement traitées dépendent
+    de la configuration des services, du système
+    d'exploitation et des choix de l'utilisateur.
   </p>
 </section>
 
 <section>
   <h2>3. Utilisation des données</h2>
+
+  <h3>3.1. Fonctionnalités de l'application</h3>
+
   <p>
-    Les informations traitées par EngineerKit servent
-    exclusivement à :
+    Les données traitées localement servent à :
   </p>
+
   <ul>
     <li>Effectuer les calculs techniques demandés.</li>
     <li>Afficher les résultats des opérations.</li>
@@ -220,62 +294,118 @@
     <li>Afficher les outils récemment consultés.</li>
     <li>Faciliter la navigation dans l'application.</li>
   </ul>
+
+  <h3>3.2. Services publicitaires</h3>
+
   <p>
-    Ces informations ne sont pas utilisées à des fins
-    de profilage publicitaire ou de suivi comportemental.
+    Les données traitées par Google AdMob peuvent
+    être utilisées pour :
+  </p>
+
+  <ul>
+    <li>Afficher des annonces publicitaires.</li>
+    <li>Personnaliser les annonces lorsque cela
+        est autorisé.</li>
+    <li>Mesurer les performances des publicités.</li>
+    <li>Limiter la répétition des annonces.</li>
+    <li>Prévenir les fraudes et les abus.</li>
+    <li>Assurer la sécurité des services.</li>
+    <li>Améliorer la qualité des services publicitaires.</li>
+  </ul>
+
+  <p>
+    Les données saisies dans les calculateurs
+    ne sont pas destinées au profilage publicitaire.
   </p>
 </section>
 
 <section>
   <h2>4. Partage et transmission des données</h2>
+
   <p>
-    Dans sa version actuelle, EngineerKit fonctionne
-    entièrement hors ligne.
+    Les données nécessaires au fonctionnement des
+    services publicitaires et à la gestion du
+    consentement peuvent être transmises à Google
+    et à ses partenaires publicitaires concernés,
+    selon les paramètres et les choix applicables.
   </p>
+
   <p>
-    L'application ne dispose pas de la permission
-    Android d'accès à Internet et ne transmet aucune
-    donnée utilisateur vers des serveurs externes.
+    Ces prestataires peuvent traiter les données
+    dans différents pays, conformément à leurs
+    propres politiques de confidentialité et aux
+    garanties légales applicables.
   </p>
+
   <p>
-    Elle ne vend, ne loue et ne partage aucune donnée
-    personnelle avec des annonceurs ou partenaires
-    commerciaux.
+    Les outils techniques d'EngineerKit restent
+    utilisables sans connexion Internet.
+    Une connexion est nécessaire pour les services
+    publicitaires et certaines opérations de
+    gestion du consentement.
   </p>
+
   <p>
-    Aucun service d'analyse comportementale,
-    d'authentification externe ou de suivi publicitaire
-    n'est actuellement intégré.
+    Pour en savoir plus sur le traitement des
+    données par Google, consultez :
   </p>
+
+  <ul>
+    <li>
+      <a href="https://policies.google.com/privacy?hl=fr"
+         target="_blank" rel="noopener noreferrer">
+        Politique de confidentialité de Google
+      </a>
+    </li>
+
+    <li>
+      <a href="https://policies.google.com/technologies/partner-sites?hl=fr"
+         target="_blank" rel="noopener noreferrer">
+        Utilisation des données par Google sur les
+        sites et applications partenaires
+      </a>
+    </li>
+  </ul>
 </section>
 
 <section>
   <h2>5. Stockage et sécurité des données</h2>
+
   <p>
     Les préférences sont conservées dans l'espace
     de stockage privé de l'application, protégé
     par les mécanismes de sécurité d'Android.
   </p>
+
   <p>
     EngineerKit utilise le mode
     <strong>Context.MODE_PRIVATE</strong> pour
     limiter l'accès aux préférences enregistrées.
   </p>
+
   <p>
     Les données de configuration ne font pas
     l'objet d'un chiffrement supplémentaire
     propre à l'application.
   </p>
+
   <p>
     Selon les paramètres de sauvegarde Android,
     certaines préférences peuvent être incluses
     dans les sauvegardes automatiques associées
     au compte Google de l'utilisateur.
   </p>
+
   <p>
     La gestion de ces sauvegardes relève des
     mécanismes du système Android et du service
     de sauvegarde utilisé.
+  </p>
+
+  <p>
+    Les données publicitaires sont traitées selon
+    les mesures de sécurité mises en œuvre par
+    Google et les prestataires concernés.
   </p>
 </section>
 
@@ -283,41 +413,115 @@
   <h2>6. Publicités et services tiers</h2>
 
   <div class="notice">
-    <strong>Version actuelle sans publicité</strong>
+    <strong>Publicités Google AdMob</strong>
+
     <p>
-      EngineerKit n'affiche actuellement aucune
-      publicité et n'intègre pas Google AdMob.
+      À partir de la version 1.0.2, EngineerKit
+      utilise Google AdMob pour afficher des
+      bannières publicitaires et financer le
+      développement de l'application.
     </p>
   </div>
 
+  <h3>6.1. Consentement des utilisateurs</h3>
+
   <p>
-    Une intégration de Google AdMob pourra être
-    envisagée dans une future mise à jour.
+    EngineerKit utilise Google User Messaging
+    Platform (UMP) pour gérer le consentement
+    relatif aux traitements publicitaires.
   </p>
+
   <p>
-    Si des services publicitaires sont ajoutés,
-    cette politique sera actualisée avant leur
-    déploiement afin de préciser les données
-    susceptibles d'être collectées, leurs finalités,
-    les partenaires concernés et les choix de
-    confidentialité proposés aux utilisateurs.
+    Dans les régions où cela est requis, notamment
+    l'Espace économique européen (EEE), le
+    Royaume-Uni et la Suisse, un formulaire de
+    consentement permet aux utilisateurs de :
   </p>
+
+  <ul>
+    <li>Accepter les traitements proposés.</li>
+    <li>Refuser le consentement.</li>
+    <li>Gérer leurs préférences de confidentialité.</li>
+  </ul>
+
   <p>
-    Les déclarations de confidentialité publiées
-    sur Google Play seront également mises à jour.
+    Les traitements reposent sur le consentement
+    lorsqu'il est requis, ou sur une autre base
+    légale applicable selon la finalité et le
+    prestataire concerné.
+  </p>
+
+  <h3>6.2. Publicités personnalisées et non personnalisées</h3>
+
+  <p>
+    Selon les choix de l'utilisateur et les
+    réglementations applicables, EngineerKit
+    peut afficher des publicités personnalisées,
+    non personnalisées ou limitées.
+  </p>
+
+  <p>
+    Dans certaines situations, aucune publicité
+    ne sera diffusée.
+  </p>
+
+  <p>
+    Les publicités non personnalisées peuvent
+    également nécessiter certains traitements
+    de données.
+  </p>
+
+  <p>
+    Le refus du consentement publicitaire ne
+    bloque pas l'accès aux fonctionnalités
+    de calcul d'EngineerKit.
+  </p>
+
+  <h3>6.3. Modification et retrait du consentement</h3>
+
+  <p>
+    Lorsque cette option est requise, les
+    utilisateurs peuvent modifier leurs
+    préférences ou retirer leur consentement
+    depuis les paramètres de confidentialité
+    de l'application.
+  </p>
+
+  <p>
+    Le retrait du consentement ne remet pas en
+    cause la licéité des traitements effectués
+    avant ce retrait.
+  </p>
+
+  <p>
+    Les utilisateurs peuvent également gérer
+    leurs préférences publicitaires depuis
+    les paramètres Android ou le service :
+  </p>
+
+  <p>
+    <a href="https://myadcenter.google.com/"
+       target="_blank" rel="noopener noreferrer">
+      Mon centre d'annonces Google
+    </a>
   </p>
 </section>
 
 <section>
   <h2>7. Conservation et suppression des données</h2>
+
+  <h3>7.1. Données locales</h3>
+
   <p>
     Les préférences locales restent enregistrées
     tant que l'application demeure installée,
     sauf si l'utilisateur décide de les effacer.
   </p>
+
   <p>
     Pour supprimer les données locales :
   </p>
+
   <ol>
     <li>Ouvrir les paramètres de l'appareil Android.</li>
     <li>Accéder à la rubrique Applications.</li>
@@ -325,101 +529,225 @@
     <li>Ouvrir la section Stockage.</li>
     <li>Choisir « Effacer les données ».</li>
   </ol>
+
   <p>
-    La désinstallation supprime également les données
-    locales de l'application sur l'appareil.
+    La désinstallation supprime également les
+    données locales de l'application sur l'appareil.
   </p>
+
   <p>
     Les éventuelles sauvegardes Android déjà
-    conservées peuvent rester soumises aux règles
+    conservées restent soumises aux règles
     du service de sauvegarde utilisé.
   </p>
+
+  <h3>7.2. Données publicitaires</h3>
+
   <p>
-    EngineerKit ne dispose d'aucune base de données
-    utilisateur distante ni de compte utilisateur
-    nécessitant une procédure de suppression.
+    Les données publicitaires et les informations
+    de consentement traitées par Google ou ses
+    partenaires sont conservées selon leurs
+    propres politiques de conservation et les
+    obligations légales applicables.
+  </p>
+
+  <p>
+    La suppression des données locales ou la
+    désinstallation de l'application ne supprime
+    pas nécessairement les données déjà transmises
+    aux services tiers.
+  </p>
+
+  <p>
+    EngineerKit ne propose pas de compte utilisateur
+    ni de base de données distante contenant les
+    données de calcul.
+  </p>
+
+  <p>
+    Pour toute demande de suppression de données,
+    l'utilisateur peut contacter le développeur
+    ou utiliser les procédures de confidentialité
+    proposées par Google.
   </p>
 </section>
 
 <section>
   <h2>8. Autorisations Android</h2>
+
   <p>
-    Dans sa version actuelle, EngineerKit ne demande
-    aucune autorisation Android sensible.
+    EngineerKit utilise les autorisations nécessaires
+    au fonctionnement de ses services publicitaires,
+    notamment :
   </p>
-  <p>L'application ne sollicite notamment pas l'accès :</p>
+
   <ul>
-    <li>À la localisation géographique.</li>
+    <li>
+      <strong>INTERNET :</strong>
+      accès aux services publicitaires en ligne.
+    </li>
+
+    <li>
+      <strong>ACCESS_NETWORK_STATE :</strong>
+      vérification de l'état de la connexion réseau.
+    </li>
+
+    <li>
+      <strong>AD_ID :</strong>
+      utilisation éventuelle de l'identifiant
+      publicitaire Android selon la version du
+      système et la configuration du SDK.
+    </li>
+  </ul>
+
+  <p>
+    Les outils de calcul ne nécessitent pas
+    l'accès :
+  </p>
+
+  <ul>
+    <li>À la localisation géographique précise.</li>
     <li>À l'appareil photo.</li>
     <li>Au microphone.</li>
     <li>Aux contacts.</li>
-    <li>Aux fichiers personnels.</li>
     <li>Aux SMS ou aux appels téléphoniques.</li>
   </ul>
+
+  <p>
+    Une localisation approximative peut toutefois
+    être estimée à partir de l'adresse IP par
+    les services publicitaires.
+  </p>
 </section>
 
 <section>
   <h2>9. Protection des utilisateurs</h2>
+
   <p>
     EngineerKit est destinée principalement aux
-    étudiants et aux professionnels de l'ingénierie.
+    étudiants, ingénieurs, techniciens et
+    professionnels de l'ingénierie.
   </p>
+
   <p>
-    Elle ne propose aucun mécanisme de création
-    de compte et ne collecte pas intentionnellement
-    de données personnelles concernant les utilisateurs.
+    L'application ne cible pas spécifiquement
+    les enfants et ne propose aucun mécanisme
+    de création de compte utilisateur.
   </p>
+
   <p>
-    Toute évolution susceptible de modifier les
-    pratiques de traitement des données entraînera
-    une révision de cette politique.
+    Les traitements publicitaires doivent
+    respecter les restrictions applicables
+    aux utilisateurs mineurs.
+  </p>
+
+  <p>
+    Toute évolution susceptible de modifier
+    les pratiques de traitement des données
+    entraînera une révision de cette politique.
   </p>
 </section>
 
 <section>
   <h2>10. Droits des utilisateurs</h2>
+
   <p>
-    Les utilisateurs peuvent contrôler les préférences
-    enregistrées localement et les supprimer à tout moment.
+    Selon la législation applicable, les utilisateurs
+    peuvent bénéficier des droits suivants :
   </p>
+
+  <ul>
+    <li>Droit d'accès aux données personnelles.</li>
+    <li>Droit de rectification.</li>
+    <li>Droit à l'effacement des données.</li>
+    <li>Droit à la limitation du traitement.</li>
+    <li>Droit à la portabilité des données.</li>
+    <li>Droit d'opposition à certains traitements.</li>
+    <li>Droit de retirer leur consentement.</li>
+    <li>Droit de saisir une autorité compétente
+        en matière de protection des données.</li>
+  </ul>
+
   <p>
-    Pour toute question relative à la confidentialité,
-    ils peuvent contacter le développeur à l'adresse :
+    Pour exercer ces droits ou poser une question
+    concernant la confidentialité, les utilisateurs
+    peuvent contacter le développeur à l'adresse :
+  </p>
+
+  <p>
     <a href="mailto:riahimarwen3@gmail.com">
       riahimarwen3@gmail.com
-    </a>.
+    </a>
+  </p>
+
+  <p>
+    Pour les données traitées par Google,
+    les utilisateurs peuvent également consulter
+    les outils et procédures disponibles dans
+    la politique de confidentialité de Google.
   </p>
 </section>
 
 <section>
   <h2>11. Modifications de la politique</h2>
+
   <p>
-    Cette politique peut être actualisée pour refléter
-    les évolutions techniques, fonctionnelles ou
-    réglementaires concernant EngineerKit.
+    Cette politique peut être actualisée pour
+    refléter les évolutions techniques,
+    fonctionnelles ou réglementaires concernant
+    EngineerKit.
   </p>
+
   <p>
-    En cas de modification importante des pratiques
-    de traitement des données, les informations
-    correspondantes seront mises à jour.
+    En cas de modification importante des
+    pratiques de traitement des données,
+    les informations correspondantes seront
+    mises à jour.
   </p>
+
   <p>
-    La date de dernière mise à jour sera indiquée
-    en haut de cette page.
+    La date de dernière mise à jour sera
+    indiquée en haut de cette page.
   </p>
 </section>
 
 <section>
   <h2>12. Contact</h2>
+
   <div class="contact">
-    <p><strong>Application :</strong> EngineerKit</p>
-    <p><strong>Développeur :</strong> Marwen Riahi</p>
+
+    <p>
+      <strong>Application :</strong> EngineerKit
+    </p>
+
+    <p>
+      <strong>Développeur :</strong> Marwen Riahi
+    </p>
+
+    <p>
+      <strong>Plateforme :</strong> Android
+    </p>
+
+    <p>
+      <strong>Identifiant de l'application :</strong>
+      com.aistudio.engineerkit.toolbox
+    </p>
+
     <p>
       <strong>Adresse e-mail :</strong>
       <a href="mailto:riahimarwen3@gmail.com">
         riahimarwen3@gmail.com
       </a>
     </p>
+
+    <p>
+      <strong>Google Play :</strong>
+      <a href="https://play.google.com/store/apps/details?id=com.aistudio.engineerkit.toolbox"
+         target="_blank" rel="noopener noreferrer">
+        Télécharger EngineerKit
+      </a>
+    </p>
+
   </div>
 </section>
 
